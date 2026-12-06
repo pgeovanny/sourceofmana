@@ -17,7 +17,7 @@ permissions:
   id-token: write
 concurrency:
   group: eldra-pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 jobs:
   build:
     uses: ./.github/workflows/export.yml
@@ -50,5 +50,8 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
+          name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
       - uses: actions/deploy-pages@v4
         id: deployment
+        with:
+          artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
