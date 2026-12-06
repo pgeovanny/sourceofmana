@@ -28,7 +28,7 @@ layout_mode = 2
 layout_mode = 2
 size_flags_vertical = 0
 mouse_filter = 1
-titleText = "Settings"
+titleText = "Configurações"
 
 [node name="Margin" type="MarginContainer" parent="Layout" unique_id=1944769664]
 custom_minimum_size = Vector2(0, 1)
@@ -63,7 +63,7 @@ size_flags_vertical = 10
 [node name="Label" type="Label" parent="Layout/Margin/TabBar/Render/RenderVBox/Preset" unique_id=1331934713]
 layout_mode = 2
 size_flags_horizontal = 3
-text = "Preset"
+text = "Predefinição"
 
 [node name="Option" type="OptionButton" parent="Layout/Margin/TabBar/Render/RenderVBox/Preset" unique_id=1281262132]
 texture_filter = 1
@@ -86,8 +86,8 @@ text = "Visual"
 
 [node name="Fullscreen" type="CheckButton" parent="Layout/Margin/TabBar/Render/RenderVBox/VisualVBox" unique_id=334337584]
 layout_mode = 2
-tooltip_text = "Makes the game fill your whole screen."
-text = "Fullscreen Mode"
+tooltip_text = "Faz o jogo ocupar toda a tela."
+text = "Tela cheia"
 
 [node name="WindowResolution" type="HBoxContainer" parent="Layout/Margin/TabBar/Render/RenderVBox/VisualVBox" unique_id=1027751738]
 layout_mode = 2
@@ -96,13 +96,13 @@ size_flags_vertical = 10
 [node name="Label" type="Label" parent="Layout/Margin/TabBar/Render/RenderVBox/VisualVBox/WindowResolution" unique_id=1003187559]
 layout_mode = 2
 size_flags_horizontal = 3
-text = " Window Resolution"
+text = " Resolução da janela"
 
 [node name="Option" type="OptionButton" parent="Layout/Margin/TabBar/Render/RenderVBox/VisualVBox/WindowResolution" unique_id=745099495]
 texture_filter = 1
 layout_mode = 2
 size_flags_horizontal = 3
-tooltip_text = "Sets the size of the game window."
+tooltip_text = "Define o tamanho da janela do jogo."
 
 [node name="Scaling" type="HBoxContainer" parent="Layout/Margin/TabBar/Render/RenderVBox/VisualVBox" unique_id=1909061268]
 layout_mode = 2
@@ -111,13 +111,13 @@ size_flags_vertical = 10
 [node name="Label" type="Label" parent="Layout/Margin/TabBar/Render/RenderVBox/VisualVBox/Scaling" unique_id=1899750434]
 layout_mode = 2
 size_flags_horizontal = 3
-text = " Scaling"
+text = " Escala"
 
 [node name="Option" type="OptionButton" parent="Layout/Margin/TabBar/Render/RenderVBox/VisualVBox/Scaling" unique_id=815910694]
 texture_filter = 1
 layout_mode = 2
 size_flags_horizontal = 3
-tooltip_text = "Zooms the whole game view by one, two or three times."
+tooltip_text = "Amplia a visão do jogo em uma, duas ou três vezes."
 selected = 0
 item_count = 3
 popup/item_0/text = "x1"
@@ -129,13 +129,13 @@ popup/item_2/id = 2
 
 [node name="ActionOverlay" type="CheckButton" parent="Layout/Margin/TabBar/Render/RenderVBox/VisualVBox" unique_id=1637200902]
 layout_mode = 2
-tooltip_text = "Shows touch buttons on screen for movement and actions."
-text = "Action Overlay"
+tooltip_text = "Mostra botões de toque para movimento e ações."
+text = "Controles na tela"
 
 [node name="ResetWindows" type="Button" parent="Layout/Margin/TabBar/Render/RenderVBox/VisualVBox" unique_id=1637200903]
 layout_mode = 2
-tooltip_text = "Resets all game windows to their default size and position."
-text = "Reset Window Layout"
+tooltip_text = "Restaura o tamanho e a posição das janelas."
+text = "Restaurar janelas"
 
 [node name="HSeparator2" type="HSeparator" parent="Layout/Margin/TabBar/Render/RenderVBox" unique_id=186324792]
 layout_mode = 2
@@ -146,22 +146,22 @@ layout_mode = 2
 [node name="Effect" type="Label" parent="Layout/Margin/TabBar/Render/RenderVBox/EffectVBox" unique_id=1300611624]
 theme_type_variation = &"ValueLabel"
 layout_mode = 2
-text = "Effect"
+text = "Efeitos"
 
 [node name="Lighting" type="CheckButton" parent="Layout/Margin/TabBar/Render/RenderVBox/EffectVBox" unique_id=392747916]
 layout_mode = 2
-tooltip_text = "Turns on dynamic lights and shadows."
-text = "Lighting"
+tooltip_text = "Ativa luzes e sombras dinâmicas."
+text = "Iluminação"
 
 [node name="HQx4" type="CheckButton" parent="Layout/Margin/TabBar/Render/RenderVBox/EffectVBox" unique_id=787563390]
 layout_mode = 2
-tooltip_text = "Smooths the image when the view is scaled up."
-text = "High Quality Scale"
+tooltip_text = "Suaviza a imagem quando a visão é ampliada."
+text = "Escala de alta qualidade"
 
 [node name="CRT" type="CheckButton" parent="Layout/Margin/TabBar/Render/RenderVBox/EffectVBox" unique_id=307353882]
 layout_mode = 2
-tooltip_text = "Adds an old television screen look."
-text = "Cathode Ray Tube"
+tooltip_text = "Aplica o efeito de uma televisão antiga."
+text = "Efeito de tela CRT"
 
 [node name="Label" type="Label" parent="Layout/Margin/TabBar/Render/RenderVBox" unique_id=1915786938]
 layout_mode = 2
@@ -186,13 +186,13 @@ text = "Volume"
 [node name="Global" type="HBoxContainer" parent="Layout/Margin/TabBar/Audio/VBoxContainer/VolumeVBox" unique_id=508225996]
 layout_mode = 2
 size_flags_vertical = 3
-tooltip_text = "Sets the volume of every sound in the game at once."
+tooltip_text = "Define o volume geral do jogo."
 
 [node name="Label" type="Label" parent="Layout/Margin/TabBar/Audio/VBoxContainer/VolumeVBox/Global" unique_id=591312565]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_type_variation = &"SettingsLabel"
-text = "Global"
+text = "Geral"
 
 [node name="HSlider" type="HSlider" parent="Layout/Margin/TabBar/Audio/VBoxContainer/VolumeVBox/Global" unique_id=1319659749]
 layout_mode = 2
@@ -205,13 +205,13 @@ ticks_on_borders = true
 [node name="Music" type="HBoxContainer" parent="Layout/Margin/TabBar/Audio/VBoxContainer/VolumeVBox" unique_id=201837471]
 layout_mode = 2
 size_flags_vertical = 3
-tooltip_text = "Sets the volume of the background music."
+tooltip_text = "Define o volume da música ambiente."
 
 [node name="Label" type="Label" parent="Layout/Margin/TabBar/Audio/VBoxContainer/VolumeVBox/Music" unique_id=201837472]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_type_variation = &"SettingsLabel"
-text = "Music"
+text = "Música"
 
 [node name="HSlider" type="HSlider" parent="Layout/Margin/TabBar/Audio/VBoxContainer/VolumeVBox/Music" unique_id=201837473]
 layout_mode = 2
@@ -224,13 +224,13 @@ ticks_on_borders = true
 [node name="Alteration SFX" type="HBoxContainer" parent="Layout/Margin/TabBar/Audio/VBoxContainer/VolumeVBox" unique_id=201837465]
 layout_mode = 2
 size_flags_vertical = 3
-tooltip_text = "Sets the volume of combat feedback like hits, crits, dodges and heals."
+tooltip_text = "Define o volume de golpes, críticos, esquivas e curas."
 
 [node name="Label" type="Label" parent="Layout/Margin/TabBar/Audio/VBoxContainer/VolumeVBox/Alteration SFX" unique_id=201837466]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_type_variation = &"SettingsLabel"
-text = "Combat"
+text = "Combate"
 
 [node name="HSlider" type="HSlider" parent="Layout/Margin/TabBar/Audio/VBoxContainer/VolumeVBox/Alteration SFX" unique_id=201837467]
 layout_mode = 2
@@ -243,13 +243,13 @@ ticks_on_borders = true
 [node name="Notification SFX" type="HBoxContainer" parent="Layout/Margin/TabBar/Audio/VBoxContainer/VolumeVBox" unique_id=201837474]
 layout_mode = 2
 size_flags_vertical = 3
-tooltip_text = "Sets the volume of alerts meant for you: whispers, level ups, skill ups and quest updates."
+tooltip_text = "Define o volume de mensagens, níveis e atualizações de missões."
 
 [node name="Label" type="Label" parent="Layout/Margin/TabBar/Audio/VBoxContainer/VolumeVBox/Notification SFX" unique_id=201837475]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_type_variation = &"SettingsLabel"
-text = "Alerts"
+text = "Alertas"
 
 [node name="HSlider" type="HSlider" parent="Layout/Margin/TabBar/Audio/VBoxContainer/VolumeVBox/Notification SFX" unique_id=201837476]
 layout_mode = 2
@@ -262,13 +262,13 @@ ticks_on_borders = true
 [node name="State SFX" type="HBoxContainer" parent="Layout/Margin/TabBar/Audio/VBoxContainer/VolumeVBox" unique_id=201837468]
 layout_mode = 2
 size_flags_vertical = 3
-tooltip_text = "Sets the volume of creatures and surrounding objects: attacks, deaths and chests opening."
+tooltip_text = "Define o volume de criaturas, objetos, ataques, mortes e baús."
 
 [node name="Label" type="Label" parent="Layout/Margin/TabBar/Audio/VBoxContainer/VolumeVBox/State SFX" unique_id=201837469]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_type_variation = &"SettingsLabel"
-text = "Creatures & Objects"
+text = "Criaturas e objetos"
 
 [node name="HSlider" type="HSlider" parent="Layout/Margin/TabBar/Audio/VBoxContainer/VolumeVBox/State SFX" unique_id=201837470]
 layout_mode = 2
@@ -281,13 +281,13 @@ ticks_on_borders = true
 [node name="Other Entities" type="HBoxContainer" parent="Layout/Margin/TabBar/Audio/VBoxContainer/VolumeVBox" unique_id=201837477]
 layout_mode = 2
 size_flags_vertical = 3
-tooltip_text = "Sets the volume of fights you are not part of. Your own actions and your target stay at full volume."
+tooltip_text = "Define o volume de combates de terceiros. Suas ações e seu alvo mantêm o volume normal."
 
 [node name="Label" type="Label" parent="Layout/Margin/TabBar/Audio/VBoxContainer/VolumeVBox/Other Entities" unique_id=201837478]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_type_variation = &"SettingsLabel"
-text = "Other Fights"
+text = "Outros combates"
 
 [node name="HSlider" type="HSlider" parent="Layout/Margin/TabBar/Audio/VBoxContainer/VolumeVBox/Other Entities" unique_id=201837479]
 layout_mode = 2
@@ -302,8 +302,8 @@ layout_mode = 2
 
 [node name="MuteUnfocused" type="CheckButton" parent="Layout/Margin/TabBar/Audio/VBoxContainer" unique_id=201837480]
 layout_mode = 2
-tooltip_text = "Silences the game while its window is in the background."
-text = "Mute When Unfocused"
+tooltip_text = "Silencia o jogo quando a janela fica em segundo plano."
+text = "Silenciar em segundo plano"
 
 [node name="Input" type="TabContainer" parent="Layout/Margin/TabBar" unique_id=753213710]
 visible = false
@@ -326,7 +326,7 @@ theme_override_constants/separation = 10
 [node name="PasswordLabel" type="Label" parent="Layout/Margin/TabBar/Account/AccountVBox" unique_id=453651108]
 theme_type_variation = &"ValueLabel"
 layout_mode = 2
-text = "Change Password"
+text = "Alterar senha"
 
 [node name="CurrentPassword" type="HBoxContainer" parent="Layout/Margin/TabBar/Account/AccountVBox" unique_id=763886695]
 layout_mode = 2
@@ -334,13 +334,13 @@ layout_mode = 2
 [node name="Label" type="Label" parent="Layout/Margin/TabBar/Account/AccountVBox/CurrentPassword" unique_id=1792890057]
 layout_mode = 2
 size_flags_horizontal = 3
-text = " Current Password"
+text = " Senha atual"
 
 [node name="Text" type="LineEdit" parent="Layout/Margin/TabBar/Account/AccountVBox/CurrentPassword" unique_id=895317565]
 texture_filter = 1
 layout_mode = 2
 size_flags_horizontal = 3
-tooltip_text = "Type your current password so we know it is really you."
+tooltip_text = "Digite sua senha atual."
 secret = true
 
 [node name="NewPassword" type="HBoxContainer" parent="Layout/Margin/TabBar/Account/AccountVBox" unique_id=1828967856]
@@ -349,13 +349,13 @@ layout_mode = 2
 [node name="Label" type="Label" parent="Layout/Margin/TabBar/Account/AccountVBox/NewPassword" unique_id=1074344070]
 layout_mode = 2
 size_flags_horizontal = 3
-text = " New Password"
+text = " Nova senha"
 
 [node name="Text" type="LineEdit" parent="Layout/Margin/TabBar/Account/AccountVBox/NewPassword" unique_id=628449545]
 texture_filter = 1
 layout_mode = 2
 size_flags_horizontal = 3
-tooltip_text = "Type the new password you want to use from now on."
+tooltip_text = "Digite a nova senha."
 secret = true
 
 [node name="ConfirmPassword" type="HBoxContainer" parent="Layout/Margin/TabBar/Account/AccountVBox" unique_id=1523694092]
@@ -364,19 +364,19 @@ layout_mode = 2
 [node name="Label" type="Label" parent="Layout/Margin/TabBar/Account/AccountVBox/ConfirmPassword" unique_id=1467792528]
 layout_mode = 2
 size_flags_horizontal = 3
-text = " Confirm Password"
+text = " Confirmar senha"
 
 [node name="Text" type="LineEdit" parent="Layout/Margin/TabBar/Account/AccountVBox/ConfirmPassword" unique_id=986277347]
 texture_filter = 1
 layout_mode = 2
 size_flags_horizontal = 3
-tooltip_text = "Type your new password again so it can be checked for typos."
+tooltip_text = "Digite novamente a nova senha."
 secret = true
 
 [node name="ChangeButton" type="Button" parent="Layout/Margin/TabBar/Account/AccountVBox" unique_id=1463781895]
 layout_mode = 2
-tooltip_text = "Saves your new password."
-text = "Change Password"
+tooltip_text = "Salva sua nova senha."
+text = "Alterar senha"
 
 [node name="StatusLabel" type="RichTextLabel" parent="Layout/Margin/TabBar/Account/AccountVBox" unique_id=1960191140]
 layout_mode = 2
@@ -397,13 +397,13 @@ theme_override_constants/separation = 10
 
 [node name="BugReports" type="CheckButton" parent="Layout/Margin/TabBar/Privacy/PrivacyVBox" unique_id=860000013]
 layout_mode = 2
-tooltip_text = "Sends anonymous crash and error reports to help fix bugs. No personal data is collected."
-text = "Bug Reports"
+tooltip_text = "Envia relatórios de falhas e erros para ajudar a corrigir problemas."
+text = "Relatórios de erros"
 
 [node name="LocalServer" type="CheckButton" parent="Layout/Margin/TabBar/Privacy/PrivacyVBox" unique_id=860000014]
 layout_mode = 2
-tooltip_text = "Connects to a dedicated server running on this machine (127.0.0.1) instead of the public server."
-text = "★ Local Server"
+tooltip_text = "Conecta a um servidor dedicado nesta máquina (127.0.0.1), em vez do servidor público."
+text = "★ Servidor local"
 
 [node name="Credits" type="ScrollContainer" parent="Layout/Margin/TabBar" unique_id=850000001]
 visible = false

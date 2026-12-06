@@ -165,7 +165,7 @@ Otherwise, have fun and thank you for playing!
 			OpenDiscord, "Join our Discord")
 
 func DisplayDeath():
-	UICommons.MessageBox(DeathMessages.Pick(), Network.TriggerRespawn, "Respawn")
+	UICommons.MessageBox(DeathMessages.Pick(), Network.TriggerRespawn, "Renascer")
 	messageBox.closeCallback = Callable()
 
 #
@@ -282,14 +282,14 @@ func EnterGame():
 			badge.name = "EldraPreviewBadge"
 			badge.text = "ELDRA • TESTE LOCAL 0.1.0"
 			badge.mouse_filter = Control.MOUSE_FILTER_IGNORE
-			badge.set_anchors_and_offsets_preset(Control.PRESET_CENTER_TOP)
 			badge.position.y = 8.0
 			badge.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 			badge.add_theme_color_override("font_color", Color(0.92, 0.83, 0.62))
 			badge.add_theme_color_override("font_outline_color", Color(0.08, 0.08, 0.1))
 			badge.add_theme_constant_override("outline_size", 5)
 			add_child(badge)
-			badge.position.x = (get_viewport_rect().size.x - badge.get_minimum_size().x) / 2.0
+			badge.set_anchors_and_offsets_preset(Control.PRESET_CENTER_TOP)
+			badge.position.x = (get_viewport().get_visible_rect().size.x - badge.get_minimum_size().x) / 2.0
 
 func ExitGame():
 	notificationLabel.ClearNotification()
