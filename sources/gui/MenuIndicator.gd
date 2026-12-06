@@ -11,10 +11,13 @@ var tween : Tween							= null
 var is_opening : bool						= false
 
 #
+func IsPreviewHidden(node: Node) -> bool:
+	return OS.has_feature("eldra_preview") and str(node.name) in ["Chat", "Social", "Emote"]
+
 func SetItemsVisible(toggle : bool):
 	for node in items.get_children():
 		if node is WindowButton:
-			node.set_visible(toggle)
+			node.set_visible(toggle and not IsPreviewHidden(node))
 			if node.targetWindow and not toggle:
 				node.targetWindow.EnableControl(toggle)
 
@@ -34,7 +37,7 @@ func UpdateIconsVisibility(progress : float, thresholds : Array[float]):
 	for i in children.size():
 		var child : Node = children[i]
 		if child is WindowButton:
-			child.set_visible(progress >= thresholds[i])
+			child.set_visible(progress >= thresholds[i] and not IsPreviewHidden(child))
 
 #
 func Close():

@@ -95,10 +95,14 @@ func GoBack():
 		CloseCurrent()
 
 func ToggleControl(control : WindowPanel):
+	if OS.has_feature("eldra_preview") and control in [socialWindow, chatWindow, tradePanel, emoteWindow]:
+		return
 	if control:
 		control.ToggleControl()
 
 func ToggleChatNewLine():
+	if OS.has_feature("eldra_preview"):
+		return
 	if chatWindow:
 		if chatWindow.is_visible() == false:
 			ToggleControl(chatWindow)
@@ -136,6 +140,8 @@ func OpenDiscord():
 	OS.shell_open(LauncherCommons.DiscordInviteLink)
 
 func DisplayFirstLogin():
+	if OS.has_feature("eldra_preview"):
+		return
 	if LauncherCommons.isWeb:
 		UICommons.MessageBox("""Welcome to Source of Mana!
 
@@ -261,6 +267,29 @@ func EnterGame():
 	actionBoxes.set_visible(true)
 	shortcuts.set_visible(true)
 	menu.SetItemsVisible(true)
+	if OS.has_feature("eldra_preview"):
+		for panel: Control in [chatWindow, socialWindow, emoteWindow, tradePanel]:
+			panel.hide()
+		var tabs: TabContainer = settingsWindow.get_node("Layout/Margin/TabBar")
+		for i in tabs.get_tab_count():
+			var tab_name: String = str(tabs.get_tab_control(i).name)
+			if tab_name in ["Account", "Privacy"]:
+				tabs.set_tab_hidden(i, true)
+			else:
+				tabs.set_tab_title(i, str({"Render": "Gráficos", "Audio": "Áudio", "Controls": "Controles", "Credits": "Créditos", "Input": "Controles"}.get(tab_name, tab_name)))
+		if not has_node("EldraPreviewBadge"):
+			var badge: Label = Label.new()
+			badge.name = "EldraPreviewBadge"
+			badge.text = "ELDRA • TESTE LOCAL 0.1.0"
+			badge.mouse_filter = Control.MOUSE_FILTER_IGNORE
+			badge.set_anchors_and_offsets_preset(Control.PRESET_CENTER_TOP)
+			badge.position.y = 8.0
+			badge.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+			badge.add_theme_color_override("font_color", Color(0.92, 0.83, 0.62))
+			badge.add_theme_color_override("font_outline_color", Color(0.08, 0.08, 0.1))
+			badge.add_theme_constant_override("outline_size", 5)
+			add_child(badge)
+			badge.position.x = (get_viewport_rect().size.x - badge.get_minimum_size().x) / 2.0
 
 func ExitGame():
 	notificationLabel.ClearNotification()
@@ -289,7 +318,14 @@ func _post_launch():
 		FSM.enter_game.connect(EnterGame)
 	if not FSM.exit_game.is_connected(ExitGame):
 		FSM.exit_game.connect(ExitGame)
-	FSM.EnterState(FSM.States.LOGIN_SCREEN)
+	if OS.has_feature("eldra_preview"):
+		loginPanel.hide()
+		characterPanel.hide()
+		buttonBoxes.hide()
+		loadingControl.show()
+		StartEldraPreview.call_deferred()
+	else:
+		FSM.EnterState(FSM.States.LOGIN_SCREEN)
 	if minimapWindow:
 		minimapWindow._post_launch()
 	if stats:
@@ -383,3 +419,68 @@ func _on_ui_margin_resized():
 
 	if Launcher.Camera:
 		Launcher.Camera.SendViewportSize()
+
+# Preview only: provision a local character without exposing any authentication UI.
+# Never callable by a remote peer or on a dedicated server.
+func StartEldraPreview() -> void:
+	if not OS.has_feature("eldra_preview"):
+		return
+	var deadline: int = Time.get_ticks_msec() + 90000
+	while not (DB.isInitialized and Launcher.World and Launcher.World.isInitialized and Launcher.SQL and Launcher.SQL.isInitialized and Network.ENetServer and Network.ENetServer.isOffline and Network.clientConnected and Peers.GetPeer(NetworkCommons.PeerAuthorityID)):
+		if Time.get_ticks_msec() > deadline:
+			EldraPreviewError("Não foi possível preparar o mundo local. Recarregue a página.")
+			return
+		await get_tree().process_frame
+	if WorldAgent.defaultSpawnLocation.map == null:
+		EldraPreviewError("O mapa inicial não está disponível.")
+		return
+	var peer_id: int = NetworkCommons.PeerAuthorityID
+	var peer: Peers.Peer = Peers.GetPeer(peer_id)
+	var account_name: String = "eldra_local_preview"
+	var nickname: String = "Vanguarda"
+	if not Launcher.SQL.HasAccount(account_name):
+		var secret: String = Crypto.new().generate_random_bytes(24).hex_encode()
+		if not Launcher.SQL.AddAccount(account_name, secret, ""):
+			EldraPreviewError("Não foi possível criar o perfil local.")
+			return
+	var account_id: int = Launcher.SQL.GetAccountID(account_name)
+	if account_id == NetworkCommons.PeerUnknownID:
+		EldraPreviewError("Perfil local indisponível.")
+		return
+	peer.SetAccount(Peers.AccountData.new(account_id, ActorCommons.Permission.NONE))
+	if Launcher.SQL.GetCharacterID(account_id, nickname) == NetworkCommons.PeerUnknownID:
+		if DB.HairstylesDB.is_empty() or DB.PalettesDB[DB.Palette.HAIR].is_empty() or DB.RacesDB.is_empty():
+			EldraPreviewError("Recursos do personagem indisponíveis.")
+			return
+		var race_id: int = DB.RacesDB.keys()[0]
+		var race: RaceData = DB.GetRace(race_id)
+		if not race or race.skins.is_empty():
+			EldraPreviewError("Aparência inicial indisponível.")
+			return
+		var skin_name: String = race.skins.keys()[0]
+		var traits: Dictionary = ActorCommons.DefaultTraits.duplicate()
+		traits.merge({"hairstyle": DB.HairstylesDB.keys()[0], "haircolor": DB.PalettesDB[DB.Palette.HAIR].keys()[0], "race": race_id, "skintone": skin_name.hash(), "gender": ActorCommons.Gender.MALE}, true)
+		var attributes: Dictionary = {"strength": 2, "vitality": 2, "agility": 0, "endurance": 1, "concentration": 0}
+		if not ActorCommons.CheckTraits(traits) or not ActorCommons.CheckAttributes(attributes) or not Launcher.SQL.AddCharacter(account_id, nickname, ActorCommons.DefaultStats, traits, attributes):
+			EldraPreviewError("Não foi possível criar o personagem local.")
+			return
+		var character_id: int = Launcher.SQL.GetCharacterID(account_id, nickname)
+		for item_data: Dictionary in ActorCommons.DefaultInventory:
+			Launcher.SQL.AddItem(character_id, item_data.get("item_id", DB.UnknownHash), item_data.get("customfield", ""), item_data.get("count", 1))
+		for skill_data: Dictionary in ActorCommons.DefaultSkills:
+			Launcher.SQL.SetSkill(character_id, skill_data.get("skill_id", DB.UnknownHash), skill_data.get("level", 1))
+	if ShaderWarmup.state != ShaderWarmup.State.DONE:
+		ShaderWarmup.Start()
+		while ShaderWarmup.state != ShaderWarmup.State.DONE and Time.get_ticks_msec() < deadline:
+			await get_tree().process_frame
+	Network.ENetServer.ConnectCharacter(nickname, peer_id)
+	while not Launcher.Player or not FSM.IsGameState():
+		if Time.get_ticks_msec() > deadline:
+			EldraPreviewError("Não foi possível entrar no mapa. Recarregue a página.")
+			return
+		await get_tree().process_frame
+
+func EldraPreviewError(message: String) -> void:
+	push_error(message)
+	loadingControl.hide()
+	UICommons.MessageBox(message, Callback.Empty, "OK")

@@ -370,6 +370,8 @@ func AuthTokenResult(accountName : String, token : String, _peerID : int):
 		Launcher.GUI.loginPanel.SaveToken(accountName, token)
 
 func CharacterError(err : NetworkCommons.AuthError, _peerID : int):
+	if OS.has_feature("eldra_preview"):
+		return
 	if Launcher.GUI:
 		Launcher.GUI.characterPanel.FillWarningLabel(err)
 
@@ -457,7 +459,7 @@ func ConnectServer():
 	Network.clientConnected = true
 	if not isOffline:
 		interfaceID = multiplayerAPI.get_unique_id()
-	if Launcher.GUI and Launcher.GUI.loginPanel:
+	if Launcher.GUI and Launcher.GUI.loginPanel and not OS.has_feature("eldra_preview"):
 		Launcher.GUI.loginPanel.EnableButtons.call_deferred(true)
 
 	var transportType : Peers.TransportType = Peers.TransportType.ENET

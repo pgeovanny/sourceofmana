@@ -5,6 +5,15 @@ const QuitText : String = "Any time spent in the real world is less time spent i
 
 #
 func Toggle():
+	if OS.has_feature("eldra_preview"):
+		if is_visible():
+			Clear()
+			Launcher.GUI.messageBox.Restore()
+		else:
+			Launcher.GUI.messageBox.Suspend()
+			Display("Continuar explorando o mundo de ELDRA?", Launcher.GUI.messageBox.Restore, "Continuar", null, "", Callable(), "", Callable(), "")
+			closeCallback = Toggle
+		return
 	if is_visible():
 		Clear()
 		Launcher.GUI.messageBox.Restore()

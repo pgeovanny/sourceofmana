@@ -11,13 +11,13 @@ var lineIdx : int								= 0
 var lineShownTimestamp : int					= 0
 
 const MinLineDurationMs : int					= 1500
-const DefaultText : String						= "Loading..."
+const DefaultText : String						= "Carregando ELDRA..."
 const ProgressLines : PackedStringArray			= [
-	"Making pixel squarish",
-	"Turn on the lights",
-	"Shade our particles",
-	"Shake the sandglobe",
-	"Feed the slimes",
+	"Preparando o mapa",
+	"Preparando a iluminação",
+	"Carregando efeitos",
+	"Preparando o mundo",
+	"Preparando criaturas",
 ]
 
 #

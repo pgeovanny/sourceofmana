@@ -24,7 +24,7 @@ jobs:
     with:
       mode: debug
       targets: Web
-      features: production
+      features: production,eldra_preview
   deploy:
     runs-on: ubuntu-latest
     needs: build
@@ -47,6 +47,7 @@ jobs:
           cp LICENSE.md site/LICENSE.md
           cp data/db/credits.json site/credits.json
           test -s site/index.html
+          printf '%s\n' "${{ github.sha }}" > site/version.txt
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site

@@ -10,8 +10,8 @@ config_version=5
 
 [application]
 
-config/name="Source of Mana"
-config/version="0.0.9"
+config/name="ELDRA MMO"
+config/version="0.1.0"
 run/main_scene="res://presets/Default.tscn"
 config/use_custom_user_dir=true
 config/custom_user_dir_name="SourceOfMana"
@@ -19,7 +19,7 @@ config/features=PackedStringArray("4.7")
 run/flush_stdout_on_print=true
 run/max_fps=60
 boot_splash/bg_color=Color(0, 0, 0, 1)
-boot_splash/image="res://data/press/splash/splashscreen.png"
+boot_splash/show_image=false
 config/icon="res://data/press/logo/logo_seed.svg"
 
 [audio]
