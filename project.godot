@@ -538,3 +538,8 @@ android/application_not_responding/attach_thread_dump=true
 [tiled_importer]
 
 enable_json_format=false
+
+[internationalization]
+
+locale/translations=PackedStringArray("res://data/i18n/pt_BR.po")
+locale/fallback="pt_BR"

@@ -1,0 +1,2 @@
+# 2.69 — Guardião validation build
+Dedicated boss geometry, animated articulated guardian, phase thresholds 65/25%, aggressive pursuit and faster cooldown, time-stepped charge, visible named casts, distinct impacts and phase HUD. Same level 10 encounter in adventure and quick isolated test; menu button and scenario selection, starter gear +0, test level 10, real resource/health mode. Lab skills remain unlocked at rank 5, so use adventure for exact progression balance. No loot/economy changes. No real browser validation yet.

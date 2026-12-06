@@ -139,6 +139,7 @@ func Quit():
 
 #
 func _init():
+	TranslationServer.set_locale("pt_BR")
 	Conf.Init()
 	Monitoring.Init()
 

@@ -1,0 +1,534 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ELDRA\n"
+"Language: pt_BR\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Name"
+msgstr "Nome"
+
+msgid "Password"
+msgstr "Senha"
+
+msgid "Confirm Password"
+msgstr "Confirmar senha"
+
+msgid "Email"
+msgstr "E-mail"
+
+msgid "Reset Code"
+msgstr "Código de recuperação"
+
+msgid "Remember me"
+msgstr "Lembrar de mim"
+
+msgid "Enter Character Name"
+msgstr "Digite o nome do personagem"
+
+msgid "Attributes"
+msgstr "Atributos"
+
+msgid "Strength"
+msgstr "Força"
+
+msgid "Vitality"
+msgstr "Vitalidade"
+
+msgid "Agility"
+msgstr "Agilidade"
+
+msgid "Endurance"
+msgstr "Resistência"
+
+msgid "Concentration"
+msgstr "Concentração"
+
+msgid "Stats"
+msgstr "Estatísticas"
+
+msgid "Level"
+msgstr "Nível"
+
+msgid "Location"
+msgstr "Localização"
+
+msgid "Previous"
+msgstr "Anterior"
+
+msgid "Next"
+msgstr "Próximo"
+
+msgid "Traits"
+msgstr "Características"
+
+msgid "Hairstyle"
+msgstr "Penteado"
+
+msgid "Hair Color"
+msgstr "Cor do cabelo"
+
+msgid "Gender"
+msgstr "Gênero"
+
+msgid "Race"
+msgstr "Raça"
+
+msgid "Ethnicity"
+msgstr "Etnia"
+
+msgid "Skin Tone"
+msgstr "Tom de pele"
+
+msgid "Drop"
+msgstr "Descartar"
+
+msgid "Unequip"
+msgstr "Desequipar"
+
+msgid "Equip"
+msgstr "Equipar"
+
+msgid "Use"
+msgstr "Usar"
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgid "Confirm"
+msgstr "Confirmar"
+
+msgid "Equipment"
+msgstr "Equipamentos"
+
+msgid "Modifiers"
+msgstr "Modificadores"
+
+msgid "Capacity"
+msgstr "Capacidade"
+
+msgid "Weight"
+msgstr "Peso"
+
+msgid "Slots"
+msgstr "Espaços"
+
+msgid "Available points"
+msgstr "Pontos disponíveis"
+
+msgid "Reset"
+msgstr "Redefinir"
+
+msgid "Save"
+msgstr "Salvar"
+
+msgid "Experience"
+msgstr "Experiência"
+
+msgid "Health"
+msgstr "Vida"
+
+msgid "Mana"
+msgstr "Mana"
+
+msgid "Stamina"
+msgstr "Vigor"
+
+msgid "Money"
+msgstr "Ouro"
+
+msgid "Attack"
+msgstr "Ataque"
+
+msgid "Defense"
+msgstr "Defesa"
+
+msgid "M. Attack"
+msgstr "Atq. mágico"
+
+msgid "M. Defense"
+msgstr "Def. mágica"
+
+msgid "Attack Range"
+msgstr "Alcance"
+
+msgid "Cast Delay"
+msgstr "Tempo de conjuração"
+
+msgid "Cooldown Delay"
+msgstr "Tempo de recarga"
+
+msgid "Crit Rate"
+msgstr "Chance crítica"
+
+msgid "Dodge Rate"
+msgstr "Chance de esquiva"
+
+msgid "Accuracy"
+msgstr "Precisão"
+
+msgid "Walk Speed"
+msgstr "Velocidade de movimento"
+
+msgid "SP Regen"
+msgstr "Regeneração de vigor"
+
+msgid "Preset"
+msgstr "Predefinição"
+
+msgid "Visual"
+msgstr "Visual"
+
+msgid "Fullscreen Mode"
+msgstr "Tela cheia"
+
+msgid " Window Resolution"
+msgstr " Resolução da janela"
+
+msgid " Scaling"
+msgstr " Escala"
+
+msgid "Action Overlay"
+msgstr "Controles na tela"
+
+msgid "Reset Window Layout"
+msgstr "Restaurar janelas"
+
+msgid "Effect"
+msgstr "Efeitos"
+
+msgid "Lighting"
+msgstr "Iluminação"
+
+msgid "High Quality Scale"
+msgstr "Escala de alta qualidade"
+
+msgid "Cathode Ray Tube"
+msgstr "Efeito de tela CRT"
+
+msgid "Volume"
+msgstr "Volume"
+
+msgid "Global"
+msgstr "Geral"
+
+msgid "Music"
+msgstr "Música"
+
+msgid "Combat"
+msgstr "Combate"
+
+msgid "Alerts"
+msgstr "Alertas"
+
+msgid "Creatures & Objects"
+msgstr "Criaturas e objetos"
+
+msgid "Other Fights"
+msgstr "Outros combates"
+
+msgid "Mute When Unfocused"
+msgstr "Silenciar em segundo plano"
+
+msgid "Change Password"
+msgstr "Alterar senha"
+
+msgid " Current Password"
+msgstr " Senha atual"
+
+msgid " New Password"
+msgstr " Nova senha"
+
+msgid " Confirm Password"
+msgstr " Confirmar senha"
+
+msgid "Bug Reports"
+msgstr "Relatórios de erros"
+
+msgid "★ Local Server"
+msgstr "★ Servidor local"
+
+msgid "You"
+msgstr "Você"
+
+msgid "Done"
+msgstr "Concluir"
+
+msgid "Lock"
+msgstr "Bloquear"
+
+msgid "No party joined"
+msgstr "Sem grupo"
+
+msgid "No guild joined"
+msgstr "Sem guilda"
+
+msgid "Whisper"
+msgstr "Sussurrar"
+
+msgid "Trade"
+msgstr "Negociar"
+
+msgid "New Password"
+msgstr "Nova senha"
+
+msgid "Switch Online"
+msgstr "Jogar online"
+
+msgid "Switch Offline"
+msgstr "Jogar offline"
+
+msgid "Playing Offline"
+msgstr "Jogando offline"
+
+msgid "Playing Online"
+msgstr "Jogando online"
+
+msgid "Send Code"
+msgstr "Enviar código"
+
+msgid "Reset Password"
+msgstr "Redefinir senha"
+
+msgid "Create"
+msgstr "Criar"
+
+msgid "Connect"
+msgstr "Entrar"
+
+msgid "Create Account"
+msgstr "Criar conta"
+
+msgid "Forgot Password"
+msgstr "Esqueci a senha"
+
+msgid "Connecting..."
+msgstr "Conectando..."
+
+msgid "Randomize"
+msgstr "Sortear aparência"
+
+msgid "Select"
+msgstr "Selecionar"
+
+msgid "New Player"
+msgstr "Novo personagem"
+
+msgid "Delete Player"
+msgstr "Excluir personagem"
+
+msgid "Inventory"
+msgstr "Inventário"
+
+msgid "Skills"
+msgstr "Habilidades"
+
+msgid "Settings"
+msgstr "Configurações"
+
+msgid "Social"
+msgstr "Social"
+
+msgid "Quest Progress"
+msgstr "Missões"
+
+msgid "Quests"
+msgstr "Missões"
+
+msgid "Minimap"
+msgstr "Minimapa"
+
+msgid "Chat"
+msgstr "Chat"
+
+msgid "Close"
+msgstr "Fechar"
+
+msgid "Exit"
+msgstr "Sair"
+
+msgid "Quit"
+msgstr "Sair"
+
+msgid "Yes"
+msgstr "Sim"
+
+msgid "No"
+msgstr "Não"
+
+msgid "Back"
+msgstr "Voltar"
+
+msgid "Continue"
+msgstr "Continuar"
+
+msgid "Loading"
+msgstr "Carregando"
+
+msgid "Loading..."
+msgstr "Carregando..."
+
+msgid "Male"
+msgstr "Masculino"
+
+msgid "Female"
+msgstr "Feminino"
+
+msgid "Human"
+msgstr "Humano"
+
+msgid "Party"
+msgstr "Grupo"
+
+msgid "Guild"
+msgstr "Guilda"
+
+msgid "Help"
+msgstr "Ajuda"
+
+msgid "General"
+msgstr "Geral"
+
+msgid "Audio"
+msgstr "Áudio"
+
+msgid "Graphics"
+msgstr "Gráficos"
+
+msgid "Controls"
+msgstr "Controles"
+
+msgid "Privacy"
+msgstr "Privacidade"
+
+msgid "Account"
+msgstr "Conta"
+
+msgid "Character"
+msgstr "Personagem"
+
+msgid "Server"
+msgstr "Servidor"
+
+msgid "Makes the game fill your whole screen."
+msgstr "Faz o jogo ocupar toda a tela."
+
+msgid "Sets the size of the game window."
+msgstr "Define o tamanho da janela do jogo."
+
+msgid "Zooms the whole game view by one, two or three times."
+msgstr "Amplia a visão do jogo em uma, duas ou três vezes."
+
+msgid "Shows touch buttons on screen for movement and actions."
+msgstr "Mostra botões de toque para movimento e ações."
+
+msgid "Resets all game windows to their default size and position."
+msgstr "Restaura o tamanho e a posição das janelas."
+
+msgid "Turns on dynamic lights and shadows."
+msgstr "Ativa luzes e sombras dinâmicas."
+
+msgid "Smooths the image when the view is scaled up."
+msgstr "Suaviza a imagem quando a visão é ampliada."
+
+msgid "Adds an old television screen look."
+msgstr "Aplica o efeito de uma televisão antiga."
+
+msgid "Sets the volume of every sound in the game at once."
+msgstr "Define o volume geral do jogo."
+
+msgid "Sets the volume of the background music."
+msgstr "Define o volume da música ambiente."
+
+msgid "Sets the volume of combat feedback like hits, crits, dodges and heals."
+msgstr "Define o volume de golpes, críticos, esquivas e curas."
+
+msgid "Sets the volume of alerts meant for you: whispers, level ups, skill ups and quest updates."
+msgstr "Define o volume de mensagens, níveis e atualizações de missões."
+
+msgid "Sets the volume of creatures and surrounding objects: attacks, deaths and chests opening."
+msgstr "Define o volume de criaturas, objetos, ataques, mortes e baús."
+
+msgid "Sets the volume of fights you are not part of. Your own actions and your target stay at full volume."
+msgstr "Define o volume de combates de terceiros. Suas ações e seu alvo mantêm o volume normal."
+
+msgid "Silences the game while its window is in the background."
+msgstr "Silencia o jogo quando a janela fica em segundo plano."
+
+msgid "Type your current password so we know it is really you."
+msgstr "Digite sua senha atual."
+
+msgid "Type the new password you want to use from now on."
+msgstr "Digite a nova senha."
+
+msgid "Type your new password again so it can be checked for typos."
+msgstr "Digite novamente a nova senha."
+
+msgid "Saves your new password."
+msgstr "Salva sua nova senha."
+
+msgid "Sends anonymous crash and error reports to help fix bugs. No personal data is collected."
+msgstr "Envia relatórios de falhas e erros para ajudar a corrigir problemas."
+
+msgid "Connects to a dedicated server running on this machine (127.0.0.1) instead of the public server."
+msgstr "Conecta a um servidor dedicado nesta máquina (127.0.0.1), em vez do servidor público."
+
+msgid "Invalid token, enter your password"
+msgstr "Token inválido. Digite sua senha."
+
+msgid "Another connection happened with the same login."
+msgstr "Outra conexão foi iniciada com a mesma conta."
+
+msgid "Invalid account name or password."
+msgstr "Nome de conta ou senha inválidos."
+
+msgid "Password should not include control characters such as tabs or line breaks."
+msgstr "A senha não deve conter tabulações ou quebras de linha."
+
+msgid "Password length should be inbetween %d and %d character long."
+msgstr "A senha deve ter entre %d e %d caracteres."
+
+msgid "Account name not available."
+msgstr "Nome de conta indisponível."
+
+msgid "Name should should only include alpha-numeric characters and symbols."
+msgstr "O nome deve conter apenas caracteres alfanuméricos e símbolos."
+
+msgid "Name length should be inbetween %d and %d character long."
+msgstr "O nome deve ter entre %d e %d caracteres."
+
+msgid "Passwords do not match."
+msgstr "As senhas não coincidem."
+
+msgid "Email is incorrect, please us a normal email format."
+msgstr "E-mail inválido. Verifique o formato."
+
+msgid "Password reset is not available on this server."
+msgstr "A recuperação de senha não está disponível neste servidor."
+
+msgid "If this email is registered, a reset code has been sent. Check your inbox."
+msgstr "Se este e-mail estiver cadastrado, um código de recuperação foi enviado. Confira sua caixa de entrada."
+
+msgid "Invalid or expired reset code."
+msgstr "Código de recuperação inválido ou expirado."
+
+msgid "Password updated successfully. You can now log in."
+msgstr "Senha atualizada. Agora você pode entrar."
+
+msgid "Could not connect to the server (Error %d).\nPlease contact us via our [url=%s][color=#%s]Discord server[/color][/url].\nMeanwhile be sure to test the offline mode!"
+msgstr "Não foi possível conectar ao servidor (erro %d).\nEntre em contato pelo [url=%s][color=#%s]Discord[/color][/url].\nEnquanto isso, experimente o modo offline!"
+
+msgid "Character is already logged in."
+msgstr "O personagem já está conectado."
+
+msgid "Could not connect to the server (Error %d)."
+msgstr "Não foi possível conectar ao servidor (erro %d)."
+
+msgid "Some character information are missing."
+msgstr "Algumas informações do personagem estão faltando."
+
+msgid "Character name not available."
+msgstr "Nome de personagem indisponível."
+
+msgid "Unknown character issue (Error %d).\nPlease contact us via our [url=%s][color=#%s]Discord server[/color][/url].\n"
+msgstr "Erro desconhecido no personagem (erro %d).\nEntre em contato pelo [url=%s][color=#%s]Discord[/color][/url].\n"
